@@ -43,16 +43,26 @@ The system is organized into several logical subsystems, each responsible for a 
 | **Comparison & Inspiration Subsystem** | Enables users to browse public CV examples and compare them with their own for inspiration. |
 | **Security Subsystem** | Implements data encryption, user authentication, and secure access control to personal documents. |
 
-# Use Case Specification by Subsystem
+# Roles and subsystems correlation table
+| Role | Subsystem | Use Case |
+| :--- | :--- | :--- |
+| Guest | Account Management | Sign Up |
+| User | Account Management | Log In |
+| User | Account Management | Log Out |
+| User | Account Management | Update Profile |
+| Guest | Educational Content Subsystem | View CV Instructions |
+| User | Educational Content Subsystem | View CV Instructions |
+| Guest | Educational Content Subsystem | View CV Examples |
+| User | Educational Content Subsystem | View CV Examples |
+| User | Resume Management Subsystem | Upload CV (PDF/DOCX) |
+| User | Resume Management Subsystem | View Uploaded CV |
+| User | Resume Management Subsystem | Delete CV |
+| User | AI Analysis Subsystem | Analyze CV |
+| User | AI Analysis Subsystem | Get CV Score |
+| User | AI Analysis Subsystem | Get Recommendations |
+| User | AI Improvement Subsystem | Improve Wording |
+| User | AI Improvement Subsystem | Optimize Structure |
+| User | Comparison & Inspiration Subsystem | Browse Public CV Examples |
+| User | Comparison & Inspiration Subsystem | Compare With Example |
+| User | Security Subsystem | Access Control |
 
-This table maps the core functionalities to their respective subsystems, identifying the primary actors and the nature of the action.
-
-| Subsystem | Use Case | Actor | Description |
-| :--- | :--- | :--- | :--- |
-| **Account Management** | Sign Up / Log In | User | Creating an account and gaining access to personalized features. |
-| **Educational Content** | View Instructions | Guest / User | Accessing step-by-step guides for each CV section. |
-| **Resume Processing** | Upload CV | User | Uploading a document for analysis (PDF/DOCX). |
-| **AI Analysis** | Get CV Score | User / AI | Receiving a percentage evaluation of the resume quality. |
-| **AI Improvement** | Improve Wording | User / AI | Using AI to rewrite or enhance professional descriptions. |
-| **Community & Inspiration** | Browse Public CVs | User | Viewing resumes of other users to find ideas and inspiration. |
-| **Security** | Access Control | System | Ensuring that only the owner can edit or delete their resume. |

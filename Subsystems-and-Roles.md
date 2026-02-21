@@ -46,29 +46,31 @@ The system is organized into several logical subsystems, each responsible for a 
 # Roles and subsystems correlation table
 | **№** |  **Role**  |         **Subsystem**                |             **Description**               | 
 |-------|------------|--------------------------------------|-------------------------------------------|
-| **1** |  **Guest** |   _Account Management Subsystem_     | Sign in                                   |
-|       |            |                                      | Sign up                                   |
+| **1** |  **Guest** |   _Account Management Subsystem_     | Sign in: enter username, password         |
+|       |            |                                      | Sign up: enter email, username, password  |
 |       |            |   _Guidance Subsystem_               | View CV instructions                      |
 |       |            |   _Publication Management Subsystem_ | View posts, published by other users      |
 |       |            |                                      | Search posts, by title                    |
 |       |            |   _Discussion Management Subsystem_  | View comments, under CV-posts             |
-| **2** |  **User**  |   _Account Management Subsystem_     | Update personal information               |
-|       |            |                                      | View personal information                 |
+| **2** |  **User**  |   _Account Management Subsystem_     | Update personal information: set email, username, password|
+|       |            |                                      | View personal information: view email, username|
 |       |            |                                      | Log out                                   |
 |       |            |   _AI Analysis Management Subsystem_ | Get detailed analysis                     |
 |       |            |   _CV Management Subsystem_          | Save results of AI analysis               |
-|       |            |                                      | View own CV-list                          |
-|       |            |                                      | View details of selected CV               |
+|       |            |                                      | View own CV-list: view previously analysed files|
+|       |            |                                      | View selected CV: view CV file, detailed analysis|
 |       |            |                                      | Delete selected CV                        |
-|       |            |   _Publication Management Subsystem_ | Create CV-post                            |
-|       |            |                                      | Update CV-post                            |
+|       |            |   _Publication Management Subsystem_ | Create CV-post: select CV, enter title of post, description|
+|       |            |                                      | Update CV-post: set title, description    |
 |       |            |                                      | Delete CV-post                            |
 |       |            |                                      | View all CV-posts                         |
+|       |            |                                      | View selected CV-post: view title, description, CV file, discussion|
 |       |            |                                      | View own publications                     |
 |       |            |                                      | Search posts, by title                    |
 |       |            |   _Guidance Subsystem_               | View CV instructions                      |
-|       |            |   _Discussion Management Subsystem_  | Create a comment under post               |
-|       |            |                                      | Update own comments                       |
+|       |            |   _Discussion Management Subsystem_  | Create a comment under post: enter comment|
+|       |            |                                      | Update own comments: update comment content|
 |       |            |                                      | Like comment                              |
+|       |            |                                      | Dislike comment                           |
 |       |            |                                      | Delete own comments                       |
 |       |            |                                      | View comments                             |

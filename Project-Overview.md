@@ -2,14 +2,6 @@
 
 > **CVision** is an intelligent platform that helps job seekers craft, verify, and manage their CVs using the power of artificial intelligence — while enabling professionals to benchmark themselves against others in their field.
 
-
-## Table of Contents
-
-- [Project Description](#-project-description)
-- [Main Goals](#-main-goals)
-- [Key Outcomes](#-key-outcomes)
-- [Target Audience](#-target-audience)
-
 ## Project Description
 
 **CVision** is an AI-driven web platform designed to revolutionize the way professionals create and validate their resumes. The platform combines automated analysis, structured learning, and community features into a single cohesive environment.

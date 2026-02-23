@@ -2,7 +2,6 @@
 
 > **CVision** is an intelligent platform that helps job seekers craft, verify, and manage their CVs using the power of artificial intelligence — while enabling professionals to benchmark themselves against others in their field.
 
----
 
 ## Table of Contents
 
@@ -10,8 +9,6 @@
 - [Main Goals](#-main-goals)
 - [Key Outcomes](#-key-outcomes)
 - [Target Audience](#-target-audience)
-
----
 
 ## Project Description
 
@@ -29,8 +26,6 @@ The system is built around four core functional modules:
 
 CVision is built on the principle that a strong CV is not just a document — it is a strategic career tool. The platform guides users from learning the basics all the way to producing a verified, polished, and competitive resume.
 
----
-
 ## Main Goals
 
 - **Automate CV quality control** — leverage AI models to detect weak descriptions, missing sections, keyword gaps, and formatting inconsistencies without requiring manual expert review.
@@ -47,7 +42,6 @@ CVision is built on the principle that a strong CV is not just a document — it
 
 - **Drive engagement through gamification** — motivate users to consistently improve their CVs by introducing a reward system built around progress tracking, achievements, and friendly competition. Users earn points and badges for completing courses, applying AI corrections, reaching CV quality score milestones, and contributing to the community. Leaderboards, streaks, and unlockable profile perks create a habit-forming experience that keeps users returning to the platform and actively working toward career readiness.
 
----
 
 ## Key Outcomes
 
@@ -69,8 +63,6 @@ CVision is built on the principle that a strong CV is not just a document — it
 - A reduction in the time-to-hire cycle by raising the average quality of submitted applications.
 - A new standard for AI-assisted career document services.
 
----
-
 ## Target Audience
 
 CVision is designed for a broad range of users at different stages of their professional journey:
@@ -86,5 +78,3 @@ Candidates applying across different countries or languages who need to understa
 
 **HR & Recruitment Teams** *(B2B use case)*
 Teams looking to recommend a standardized CV preparation tool to candidates or integrate CV quality checks into their pre-screening workflow.
-
----

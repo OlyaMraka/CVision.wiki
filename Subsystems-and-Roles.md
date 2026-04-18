@@ -59,7 +59,7 @@ The system is organized into several logical subsystems, each responsible for a 
 |       |            |   _AI Analysis Management Subsystem_ | Get detailed analysis                                  | ☑           |
 |       |            |   _CV Management Subsystem_          | Save results of AI analysis                            | ☑           |
 |       |            |                                      | View own CV-list: view previously analysed files       | ☑           |
-|       |            |                                      | View selected CV: view CV file, detailed analysis      | ☒           |
+|       |            |                                      | View selected CV: view CV file, detailed analysis      | ☑           |
 |       |            |                                      | Delete selected CV                                     | ☑           |
 |       |            |                                      | View deleted CV analyses                               | ☑           |
 |       |            |   _Publication Management Subsystem_ | Create CV-post: select CV, enter title of post, description| ☑       |

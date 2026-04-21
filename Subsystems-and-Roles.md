@@ -62,6 +62,7 @@ The system is organized into several logical subsystems, each responsible for a 
 |       |            |                                      | View selected CV: view CV file, detailed analysis      | ☑           |
 |       |            |                                      | Delete selected CV                                     | ☑           |
 |       |            |                                      | View deleted CV analyses                               | ☑           |
+|       |            |                                      | View vacancies related to selected CV analysis         | ☑           |
 |       |            |   _Publication Management Subsystem_ | Create CV-post: select CV, enter title of post, description| ☑       |
 |       |            |                                      | Update CV-post: set title, description                 | ☑           |
 |       |            |                                      | Delete CV-post                                         | ☑           |

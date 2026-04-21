@@ -77,3 +77,6 @@ The system is organized into several logical subsystems, each responsible for a 
 |       |            |                                      | Dislike comment                                        | ☑           |
 |       |            |                                      | Delete own comments                                    | ☑           |
 |       |            |                                      | View comments                                          | ☑           |
+|       |            |                                      | Add Contacts                                           | ☑           |
+|       |            |                                      | Search Contacts                                        | ☑           |
+|       |            |                                      | Send Message to User                                   | ☑           |
